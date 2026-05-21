@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "nombre": "Virginia Riveros",
+    "puesto": "Estudiante Developer",
+    "email": "leo@gmail.com",
+    "foto": "/images/persona1.jpg"
+  },
+  {
+    "id": 2,
+    "nombre": "Monchi",
+    "puesto": "Mascota Backend Developer",
+    "email": "sabrina@gmail.com",
+    "foto": "/images/persona2.jpg"
+  },
+  {
+    "id": 3,
+    "nombre": "Bauti el Tati",
+    "puesto": "Sobrinito UI Designer",
+    "email": "matias@gmail.com",
+    "foto": "/images/persona3.jpg"
+  }
+]

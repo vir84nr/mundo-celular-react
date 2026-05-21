@@ -1,0 +1,45 @@
+[
+  {
+    "id": 1,
+    "nombre": "Moto G05",
+    "precio": 1500000,
+    "stock": 5,
+    "imagen": "/images/celular1.jpg"
+  },
+  {
+    "id": 2,
+    "nombre": "Samsung Galaxy S26",
+    "precio": 45000,
+    "stock": 10,
+    "imagen": "/images/celular2.jpg"
+  },
+  {
+    "id": 3,
+    "nombre": "Moto G56 5G",
+    "precio": 95000,
+    "stock": 8,
+    "imagen": "/images/celular3.jpg"
+  },
+  {
+    "id": 1,
+    "nombre": "Samsung Galaxy A16",
+    "precio": 1500000,
+    "stock": 5,
+    "imagen": "/images/celular4.jpg"
+  },
+  {
+    "id": 1,
+    "nombre": "Motorola Edge 60",
+    "precio": 1500000,
+    "stock": 5,
+    "imagen": "/images/celular5.jpg"
+  },
+  {
+    "id": 1,
+    "nombre": "Motorola Razr 60",
+    "precio": 1500000,
+    "stock": 5,
+    "imagen": "/images/celular6.jpg"
+  }
+]
+
