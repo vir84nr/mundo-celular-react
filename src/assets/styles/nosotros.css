@@ -1,0 +1,199 @@
+/*==================================================
+                NOSOTROS
+==================================================*/
+
+.nosotros{
+
+    max-width:1200px;
+
+    margin:auto;
+
+    padding:50px 20px;
+
+}
+
+/*==================================================
+                CABECERA
+==================================================*/
+
+.nosotros-header{
+
+    text-align:center;
+
+    margin-bottom:50px;
+
+}
+
+.nosotros-header h1{
+
+    font-size:42px;
+
+    color:#0f172a;
+
+    margin-bottom:15px;
+
+}
+
+.nosotros-header p{
+
+    font-size:18px;
+
+    color:#64748b;
+
+    max-width:700px;
+
+    margin:auto;
+
+    line-height:1.8;
+
+}
+
+/*==================================================
+                INFORMACIÓN
+==================================================*/
+
+.nosotros-info{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+    gap:30px;
+
+    margin-bottom:50px;
+
+}
+
+.info-card{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:30px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.info-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.info-card h2{
+
+    color:#2563eb;
+
+    margin-bottom:15px;
+
+}
+
+.info-card p{
+
+    color:#64748b;
+
+    line-height:1.8;
+
+}
+
+/*==================================================
+                EQUIPO
+==================================================*/
+
+.nosotros-equipo{
+
+    margin-top:40px;
+
+}
+
+.nosotros-equipo h2{
+
+    text-align:center;
+
+    margin-bottom:30px;
+
+}
+
+.equipo-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+
+    gap:25px;
+
+}
+
+.miembro{
+
+    background:white;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    text-align:center;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.miembro img{
+
+    width:100%;
+
+    aspect-ratio:1/1;
+
+    object-fit:cover;
+
+}
+
+.miembro h3{
+
+    margin:18px 0 10px;
+
+}
+
+.miembro p{
+
+    padding-bottom:20px;
+
+    color:#64748b;
+
+}
+
+/*==================================================
+                RESPONSIVE
+==================================================*/
+
+@media(max-width:768px){
+
+.nosotros{
+
+    padding:30px 15px;
+
+}
+
+.nosotros-header h1{
+
+    font-size:32px;
+
+}
+
+.nosotros-info{
+
+    grid-template-columns:1fr;
+
+}
+
+.equipo-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+}

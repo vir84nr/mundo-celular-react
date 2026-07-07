@@ -1,0 +1,396 @@
+/*==================================================
+                PANEL ADMIN
+==================================================*/
+
+.panel-admin{
+
+    max-width:1300px;
+
+    margin:auto;
+
+    padding:40px 20px;
+
+}
+
+.panel-admin h1{
+
+    margin-bottom:30px;
+
+}
+
+/*==================================================
+                TABS
+==================================================*/
+
+.tabs-admin{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:15px;
+
+    margin-bottom:35px;
+
+}
+
+.tabs-admin button{
+
+    padding:14px 24px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#e5e7eb;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+.tabs-admin button:hover{
+
+    background:#d1d5db;
+
+}
+
+.tabs-admin .activo{
+
+    background:#2563eb;
+
+    color:white;
+
+}
+
+/*==================================================
+                FORMULARIO
+==================================================*/
+
+.form-admin{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+    gap:15px;
+
+    margin-bottom:35px;
+
+}
+
+.form-admin input,
+
+.form-admin select{
+
+    width:100%;
+
+    padding:14px;
+
+    border:1px solid #d1d5db;
+
+    border-radius:10px;
+
+    font-size:15px;
+
+}
+
+.form-admin input:focus,
+
+.form-admin select:focus{
+
+    outline:none;
+
+    border-color:#2563eb;
+
+}
+
+.form-admin button{
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    border-radius:10px;
+
+    padding:14px;
+
+    font-weight:bold;
+
+}
+
+.form-admin button:hover{
+
+    background:#1d4ed8;
+
+}
+
+/*==================================================
+                CUPONES
+==================================================*/
+
+.admin-cupones{
+
+    margin-top:30px;
+
+}
+
+.form-cupon{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:15px;
+
+    margin-bottom:30px;
+
+}
+
+.form-cupon input{
+
+    flex:1;
+
+    min-width:180px;
+
+    padding:14px;
+
+    border-radius:10px;
+
+    border:1px solid #d1d5db;
+
+}
+
+.form-cupon button{
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    border-radius:10px;
+
+    padding:14px 20px;
+
+}
+
+.form-cupon button:hover{
+
+    background:#1d4ed8;
+
+}
+
+/*==================================================
+                TABLAS
+==================================================*/
+
+.tabla-admin{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    background:white;
+
+    border-radius:16px;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.tabla-admin th{
+
+    background:#2563eb;
+
+    color:white;
+
+    padding:16px;
+
+    text-align:left;
+
+}
+
+.tabla-admin td{
+
+    padding:16px;
+
+    border-bottom:1px solid #e5e7eb;
+
+    text-align:left;
+
+    /*vertical-align:middle;*/
+   
+
+}
+
+.tabla-admin tr:hover{
+
+    background:#f8fafc;
+
+}
+
+/*==================================================
+                BOTONES
+==================================================*/
+
+.btn-editar{
+
+    background:#959594;
+
+    color:white;
+
+    border:none;
+
+    padding:10px 16px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    margin-right:8px;
+
+}
+
+.btn-editar:hover{
+
+    background:#d97706;
+
+}
+
+.btn-eliminar{
+
+    background:#dc2626;
+
+    color:white;
+
+    border:none;
+
+    padding:10px 16px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+}
+
+.btn-eliminar:hover{
+
+    background:#b91c1c;
+
+}
+
+/*==================================================
+                RESPONSIVE
+==================================================*/
+
+@media(max-width:900px){
+
+.tabs-admin{
+
+    justify-content:center;
+
+}
+
+.tabla-admin{
+
+    display:block;
+
+    overflow-x:auto;
+
+}
+
+}
+
+@media(max-width:600px){
+
+.panel-admin{
+
+    padding:20px 10px;
+
+}
+
+.form-cupon{
+
+    flex-direction:column;
+
+}
+
+.form-admin{
+
+    grid-template-columns:1fr;
+
+}
+
+}
+/*==================================================
+            TABLA RESPONSIVE
+==================================================*/
+
+.tabla-responsive{
+    width:100%;
+    overflow-x:auto;
+    -webkit-overflow-scrolling:touch;
+    border-radius:18px;
+}
+
+/* La tabla nunca se achica de este ancho */
+.tabla-responsive table{
+    min-width:900px;
+}
+
+@media (max-width:768px){
+
+    .panel-admin{
+        padding:20px 12px;
+    }
+
+    .tabs-admin{
+        flex-direction:column;
+    }
+
+    .tabs-admin button{
+        width:100%;
+    }
+
+    .form-admin{
+        grid-template-columns:1fr;
+    }
+
+    .form-admin button{
+        width:100%;
+    }
+
+    .form-cupon{
+        flex-direction:column;
+    }
+
+    .form-cupon input,
+    .form-cupon button{
+        width:100%;
+    }
+
+    table{
+        font-size:14px;
+    }
+
+    td,
+    th{
+        padding:12px;
+        white-space:nowrap;
+    }
+
+    .btn-editar,
+    .btn-eliminar{
+        padding:6px 10px;
+        font: size 10px;
+    }
+
+}

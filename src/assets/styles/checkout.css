@@ -1,0 +1,205 @@
+/*==================================================
+                    CHECKOUT
+==================================================*/
+
+.checkout{
+
+    max-width:650px;
+
+    margin:50px auto;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+}
+
+.checkout h1{
+
+    text-align:center;
+
+    margin-bottom:30px;
+
+    color:#0f172a;
+
+}
+
+.checkout input{
+
+    width:100%;
+
+    padding:14px;
+
+    margin-bottom:18px;
+
+    border:1px solid #d1d5db;
+
+    border-radius:10px;
+
+    font-size:16px;
+
+    transition:.2s;
+
+}
+
+.checkout input:focus{
+
+    outline:none;
+
+    border-color:#2563eb;
+
+}
+
+.checkout h2{
+
+    margin:25px 0;
+
+    text-align:center;
+
+    color:#2563eb;
+
+}
+
+.checkout button{
+
+    width:100%;
+
+    padding:16px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#2563eb;
+
+    color:white;
+
+    font-size:17px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+.checkout button:hover{
+
+    background:#1d4ed8;
+
+}
+
+/*==================================================
+                COMPRA EXITOSA
+==================================================*/
+
+.checkout-ok{
+
+    max-width:700px;
+
+    margin:80px auto;
+
+    padding:50px;
+
+    background:white;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+}
+
+.checkout-ok h1{
+
+    color:#16a34a;
+
+    margin-bottom:20px;
+
+}
+
+.checkout-ok h2{
+
+    margin:25px 0 10px;
+
+}
+
+.checkout-ok p{
+
+    font-size:22px;
+
+    font-weight:bold;
+
+    color:#2563eb;
+
+    word-break:break-all;
+
+}
+
+.checkout-ok a{
+
+    display:inline-block;
+
+    margin-top:35px;
+
+    background:#2563eb;
+
+    color:white;
+
+    padding:14px 30px;
+
+    border-radius:10px;
+
+    font-weight:bold;
+
+    transition:.25s;
+
+}
+
+.checkout-ok a:hover{
+
+    background:#1d4ed8;
+
+}
+
+/*==================================================
+                RESPONSIVE
+==================================================*/
+
+@media(max-width:768px){
+
+.checkout{
+
+    margin:20px;
+
+    padding:25px;
+
+}
+
+.checkout-ok{
+
+    margin:20px;
+
+    padding:30px;
+
+}
+
+.checkout h1{
+
+    font-size:28px;
+
+}
+
+.checkout-ok h1{
+
+    font-size:30px;
+
+}
+
+}

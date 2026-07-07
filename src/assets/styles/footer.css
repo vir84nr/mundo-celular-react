@@ -1,0 +1,92 @@
+/*==================================================
+                    FOOTER
+==================================================*/
+
+.footer{
+
+    background:#0f172a;
+
+    margin-top:60px;
+
+    padding:40px 20px;
+
+}
+
+/*==================================================
+                TITULO
+==================================================*/
+
+.empresa{
+
+    text-align:center;
+
+    margin-bottom:35px;
+
+}
+
+.empresa h2{
+
+    color:white;
+
+    font-size:30px;
+
+    margin-bottom:10px;
+
+}
+
+.empresa p{
+
+    color:#cbd5e1;
+
+    font-size:17px;
+
+}
+.footer-titulo{
+    text-align:center;
+    margin-bottom:45px;
+}
+
+.footer-titulo h2{
+    color:#ffffff;
+    font-size:2rem;
+    margin-bottom:10px;
+    font-weight:700;
+}
+
+.footer-titulo p{
+    color:#cbd5e1;
+    font-size:1.1rem;
+}
+
+.footer-line{
+    width:90px;
+    height:4px;
+    background:#2563eb;
+    border-radius:10px;
+    margin:18px auto 0;
+}
+/*==================================================
+                RESPONSIVE
+==================================================*/
+
+@media(max-width:768px){
+
+.footer{
+
+    padding:30px 15px;
+
+}
+
+.empresa h2{
+
+    font-size:26px;
+
+}
+
+.empresa p{
+
+    font-size:16px;
+
+}
+
+}

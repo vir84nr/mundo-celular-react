@@ -1,3 +1,5 @@
+import "../../assets/styles/colaboradores.css";
+import "../../assets/styles/footer.css";
 import { useEffect, useState } from "react";
 
 function Footer() {
@@ -8,45 +10,69 @@ function Footer() {
 
     fetch("/data/nosotros.json")
       .then((respuesta) => respuesta.json())
-      .then((datos) => setEquipo(datos));
+      .then((datos) => setEquipo(datos))
+      .catch((error) => console.log(error));
 
   }, []);
 
   return (
+
     <footer className="footer">
 
-      <div className="empresa">
+      <div className="footer-container">
 
-        <h2>Nuestros Colaboradores</h2>
+        <div className="footer-titulo">
 
-        <p> En tu tienda de celulares online</p>
+          <h2>
+            Nuestros Colaboradores
+          </h2>
 
-      </div>
+          <p>
+            En tu tienda de celulares online
+          </p>
 
-      <div className="equipo">
+        </div>
 
-        {equipo.map((persona) => (
+        <div className="equipo">
 
-          <div className="card-persona" key={persona.id}>
+          {equipo.map((persona) => (
 
-            <img
-              src={persona.foto}
-              alt={persona.nombre}
-              width="120"
-            />
+            <div
+              className="card-persona"
+              key={persona.id}
+            >
 
-            <h3>{persona.nombre}</h3>
+              <img
+                src={persona.foto}
+                alt={persona.nombre}
+              />
 
-            <p>{persona.puesto}</p>
+              <h3>
+                {persona.nombre}
+              </h3>
 
-          </div>
+              <span>
+                {persona.puesto}
+              </span>
 
-        ))}
+            </div>
+
+          ))}
+
+        </div>
+
+        <div className="footer-copy">
+
+          © {new Date().getFullYear()} Mundo Celular · Todos los derechos reservados.
+
+        </div>
 
       </div>
 
     </footer>
+
   );
+
 }
 
 export default Footer;

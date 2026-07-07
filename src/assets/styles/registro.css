@@ -1,0 +1,151 @@
+/*==================================================
+                    REGISTRO
+==================================================*/
+
+.registro{
+
+    min-height:70vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:40px 20px;
+
+}
+
+.registro-card{
+
+    width:100%;
+
+    max-width:500px;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+}
+
+.registro-card h1{
+
+    text-align:center;
+
+    margin-bottom:30px;
+
+    color:#0f172a;
+
+}
+
+.registro-card form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+}
+
+.registro-card input{
+
+    width:100%;
+
+    padding:14px;
+
+    border:1px solid #d1d5db;
+
+    border-radius:10px;
+
+    font-size:16px;
+
+    transition:.2s;
+
+}
+
+.registro-card input:focus{
+
+    outline:none;
+
+    border-color:#2563eb;
+
+}
+
+.registro-card button{
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    padding:15px;
+
+    border-radius:10px;
+
+    font-size:16px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+.registro-card button:hover{
+
+    background:#1d4ed8;
+
+}
+
+.registro-card p{
+
+    margin-top:20px;
+
+    text-align:center;
+
+}
+
+.registro-card a{
+
+    color:#2563eb;
+
+    font-weight:bold;
+
+}
+
+.error-registro{
+
+    color:#dc2626;
+
+    text-align:center;
+
+    font-size:14px;
+
+}
+
+/*==================================================
+                RESPONSIVE
+==================================================*/
+
+@media(max-width:768px){
+
+.registro-card{
+
+    padding:25px;
+
+}
+
+.registro-card h1{
+
+    font-size:30px;
+
+}
+
+}

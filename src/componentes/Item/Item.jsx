@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
-import { useState } from "react";
+import { useState, useContext } from "react";
+import { CartContext } from "../../context/CartContext";
 
 function Item({ producto }) {
 
@@ -7,14 +8,20 @@ function Item({ producto }) {
 
   const [cantidad, setCantidad] = useState(0);
 
+  const { addToCart } = useContext(CartContext);
+
   const toggleFavorito = () => {
+
     setFavorito(!favorito);
+
   };
 
   const sumarCantidad = () => {
 
     if (cantidad < producto.stock) {
+
       setCantidad(cantidad + 1);
+
     }
 
   };
@@ -22,82 +29,160 @@ function Item({ producto }) {
   const restarCantidad = () => {
 
     if (cantidad > 0) {
+
       setCantidad(cantidad - 1);
+
+    }
+
+  };
+
+  const agregarCarrito = () => {
+
+    if (cantidad > 0) {
+
+      addToCart(producto, cantidad);
+
+      alert("Producto agregado al carrito");
+
+      setCantidad(0);
+
     }
 
   };
 
   return (
+
     <div className="card-producto">
 
-      <span
+      <button
         className="favorito"
         onClick={toggleFavorito}
       >
-        {favorito ? "⭐" : "☆"}
-      </span>
 
-      <img
-        src={producto.imagen}
-        alt={producto.nombre}
-      />
+        {favorito ? "❤️" : "🤍"}
 
-      <h3>{producto.nombre}</h3>
+      </button>
 
-      <p className="precio">
-        ${producto.precio}
-      </p>
+      <div className="imagen-producto">
 
-      {
-        producto.stock > 0
-          ? (
-            <p className="stock">
-              Stock disponible: {producto.stock}
-            </p>
-          )
-          : (
-            <p className="sin-stock">
-              Sin stock
-            </p>
-          )
-      }
+        <img
+
+          src={producto.imagen}
+
+          alt={producto.nombre}
+
+        />
+
+      </div>
+
+      <div className="info-producto">
+
+        <h3>
+
+          {producto.nombre}
+
+        </h3>
+
+        <p className="precio">
+
+          $
+
+          {producto.precio.toLocaleString("es-AR")}
+
+        </p>
+
+        {
+
+          producto.stock > 0 ?
+
+          <p className="stock">
+
+            ✔ Stock disponible
+
+          </p>
+
+          :
+
+          <p className="sin-stock">
+
+            Sin stock
+
+          </p>
+
+        }
+
+      </div>
 
       <div className="contador">
 
         <button
+
           onClick={restarCantidad}
+
           disabled={cantidad === 0}
+
         >
-          -
+
+          −
+
         </button>
 
-        <span>{cantidad}</span>
+        <span>
+
+          {cantidad}
+
+        </span>
 
         <button
+
           onClick={sumarCantidad}
+
           disabled={cantidad >= producto.stock}
+
         >
+
           +
+
         </button>
 
       </div>
 
       <button
+
         className="btn-carrito"
-        disabled={producto.stock === 0}
+
+        onClick={agregarCarrito}
+
+        disabled={
+
+          cantidad === 0 ||
+
+          producto.stock === 0
+
+        }
+
       >
+
         Agregar al carrito
+
       </button>
 
       <Link
-        className="btn-detalle"
+
         to={`/producto/${producto.id}`}
+
+        className="btn-detalle"
+
       >
+
         Ver detalle
+
       </Link>
 
     </div>
+
   );
+
 }
 
 export default Item;

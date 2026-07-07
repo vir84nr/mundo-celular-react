@@ -1,0 +1,219 @@
+/*==================================================
+                DETALLE PRODUCTO
+==================================================*/
+
+.detalle-producto{
+
+    max-width:1200px;
+
+    margin:50px auto;
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:40px;
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:50px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    align-items:center;
+
+}
+
+/*==================================================
+                IMAGEN
+==================================================*/
+
+.detalle-imagen{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.detalle-imagen img{
+
+    width:100%;
+
+    max-width:420px;
+
+    object-fit:contain;
+
+    transition:.3s;
+
+}
+
+.detalle-imagen img:hover{
+
+    transform:scale(1.05);
+
+}
+
+/*==================================================
+                INFORMACION
+==================================================*/
+
+.detalle-info{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.categoria{
+
+    display:inline-block;
+
+    width:max-content;
+
+    background:#dbeafe;
+
+    color:#2563eb;
+
+    padding:8px 16px;
+
+    border-radius:30px;
+
+    font-weight:600;
+
+    margin-bottom:20px;
+
+}
+
+.detalle-info h1{
+
+    font-size:40px;
+
+    margin-bottom:20px;
+
+}
+
+.estrellas{
+
+    color:#fbbf24;
+
+    font-size:24px;
+
+    margin-bottom:20px;
+
+}
+
+.precio-detalle{
+
+    font-size:46px;
+
+    color:#2563eb;
+
+    font-weight:bold;
+
+    margin-bottom:20px;
+
+}
+
+.stock-detalle{
+
+    font-size:18px;
+
+    margin-bottom:25px;
+
+}
+
+.stock-detalle strong{
+
+    color:#16a34a;
+
+}
+
+.descripcion{
+
+    color:#64748b;
+
+    margin-bottom:25px;
+
+    line-height:1.8;
+
+}
+
+/*==================================================
+                BENEFICIOS
+==================================================*/
+
+.beneficios-detalle{
+
+    margin-top:25px;
+
+    border-top:1px solid #e5e7eb;
+
+    padding-top:25px;
+
+}
+
+.beneficios-detalle p{
+
+    margin:10px 0;
+
+    color:#475569;
+
+}
+
+/*==================================================
+                BOTON
+==================================================*/
+
+.detalle-info .btn-carrito{
+
+    margin-top:20px;
+
+}
+
+/*==================================================
+                RESPONSIVE
+==================================================*/
+
+@media(max-width:900px){
+
+.detalle-producto{
+
+    grid-template-columns:1fr;
+
+    text-align:center;
+
+    padding:25px;
+
+}
+
+.detalle-imagen img{
+
+    max-width:280px;
+
+}
+
+.categoria{
+
+    margin:auto auto 20px;
+
+}
+
+.detalle-info h1{
+
+    font-size:32px;
+
+}
+
+.precio-detalle{
+
+    font-size:38px;
+
+}
+
+}
